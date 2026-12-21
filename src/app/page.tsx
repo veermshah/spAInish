@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Sparkles, TrendingUp, Zap } from "lucide-react";
 import dynamic from "next/dynamic";
+import { SafeBoundary } from "@/components/SafeBoundary";
 
 const Spline = dynamic(
     () => import("@splinetool/react-spline").then((mod) => mod.default),
@@ -74,7 +75,10 @@ export default function Home() {
             {/* Globe Background - only render on client */}
             {mounted && (
                 <div className="absolute inset-0 z-0">
-                    <Spline scene="https://prod.spline.design/DMgqegIru5gadIVJ/scene.splinecode" />
+                    {/* The 3D scene throws without WebGL or when Spline's CDN is unreachable */}
+                    <SafeBoundary>
+                        <Spline scene="https://prod.spline.design/DMgqegIru5gadIVJ/scene.splinecode" />
+                    </SafeBoundary>
                 </div>
             )}
 
