@@ -93,7 +93,7 @@ export default function LessonsPage() {
         { spanish: "Gracias", english: "Thank you" },
         { spanish: "Por favor", english: "Please" },
         { spanish: "Perdón", english: "Excuse me" },
-        { spanish: "Lo siento", english: "I&apos;m sorry" },
+        { spanish: "Lo siento", english: "I'm sorry" },
         { spanish: "Buenos días", english: "Good morning" },
         { spanish: "Buenas noches", english: "Good night" },
         { spanish: "Hasta luego", english: "See you later" },

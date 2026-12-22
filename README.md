@@ -1,5 +1,9 @@
 # Habla
 
+[![Habla demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 22-second demo](media/demo.mp4)
+
 An AI Spanish tutor that you talk to. Habla gives you a voice conversation partner in the browser or on a real phone call. It writes reading lessons at your level and keeps track of your progress. The tutor remembers what you tell it between sessions.
 
 **Live:** https://habla-two.vercel.app
